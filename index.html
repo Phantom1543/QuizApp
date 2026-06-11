@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>HighTech Quiz Pro</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Quiz.css">
+</head>
+<body>
+
+<div class="app">
+
+    <header>
+        <h1>⚡ HighTech Quiz Pro</h1>
+        <button id="themeToggle">🌙</button>
+    </header>
+
+    <!-- Difficulty Screen -->
+    <div id="difficultyScreen">
+        <h2>Select Difficulty</h2>
+        <button class="difficulty" data-level="easy">Easy</button>
+        <button class="difficulty" data-level="medium">Medium</button>
+        <button class="difficulty" data-level="hard">Hard</button>
+    </div>
+
+    <!-- Quiz Screen -->
+    <div id="quizScreen" class="hidden">
+
+        <div class="top-bar">
+            <div id="questionCounter"></div>
+            <div id="scoreDisplay"></div>
+        </div>
+
+        <div id="streakDisplay"></div>
+
+        <div class="lifelines">
+            <button id="fiftyBtn">50/50</button>
+            <button id="skipBtn">Skip</button>
+            <button id="pauseBtn">Pause</button>
+        </div>
+
+        <div class="timer-bar">
+            <div id="timerProgress"></div>
+        </div>
+
+        <div id="timerText"></div>
+
+        <h2 id="questionText"></h2>
+
+        <div class="options">
+            <button class="option"></button>
+            <button class="option"></button>
+            <button class="option"></button>
+            <button class="option"></button>
+        </div>
+
+        <div id="result"></div>
+        <div id="leaderboard"></div>
+
+    </div>
+
+</div>
+
+<!-- Sound Effects -->
+<audio id="clickSound" src="assets/sounds/click.mp3"></audio>
+<audio id="correctSound" src="assets/sounds/correct.mp3"></audio>
+<audio id="wrongSound" src="assets/sounds/wrong.mp3"></audio>
+<audio id="tickSound" src="assets/sounds/tick.mp3"></audio>
+<audio id="timeoutSound" src="assets/sounds/timeout.mp3"></audio>
+
+<script src="Quiz.js"></script>
+</body>
+</html>
